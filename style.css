@@ -1,0 +1,201 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background: #eef2f7;
+  color: #172033;
+  transition: 0.3s;
+}
+
+.app {
+  max-width: 500px;
+  margin: auto;
+  padding: 22px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 5px 25px #0001;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h1 {
+  color: #1746a2;
+  font-size: 25px;
+  margin-bottom: 5px;
+}
+
+p {
+  color: #777;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 15px;
+}
+
+#themeBtn {
+  background: #e9eefb;
+  font-size: 22px;
+}
+
+label {
+  display: block;
+  margin: 25px 0 8px;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 18px;
+}
+
+h2 {
+  font-size: 19px;
+  margin-top: 28px;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-title h2 {
+  margin-bottom: 15px;
+}
+
+#percentTotal {
+  color: #16834a;
+  font-weight: bold;
+}
+
+.result {
+  display: grid;
+  grid-template-columns: 1fr 65px 90px;
+  align-items: center;
+  gap: 5px;
+  padding: 13px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.result input {
+  padding: 8px 4px;
+  font-size: 15px;
+  text-align: center;
+}
+
+.result strong {
+  text-align: right;
+  font-size: 15px;
+}
+
+.chart {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  margin: 20px auto;
+  background: #ddd;
+}
+
+#legend {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  font-size: 12px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  flex-shrink: 0;
+}
+
+.total {
+  margin-top: 25px;
+  font-size: 23px;
+  font-weight: bold;
+  color: #16834a;
+}
+
+.buttons {
+  display: grid;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+#pdfBtn {
+  background: #1746a2;
+  color: white;
+}
+
+#resetBtn {
+  background: #e9eefb;
+  color: #1746a2;
+}
+
+/* Dark Mode */
+
+body.dark {
+  background: #111827;
+  color: white;
+}
+
+body.dark .app {
+  background: #1f2937;
+}
+
+body.dark p {
+  color: #bbb;
+}
+
+body.dark .result {
+  border-color: #374151;
+}
+
+body.dark input {
+  background: #374151;
+  color: white;
+  border-color: #555;
+}
+
+body.dark #themeBtn,
+body.dark #resetBtn {
+  background: #374151;
+  color: white;
+}
+
+@media print {
+  body {
+    background: white;
+    padding: 0;
+  }
+
+  .app {
+    box-shadow: none;
+  }
+
+  #themeBtn, .buttons {
+    display: none;
+  }
+}
